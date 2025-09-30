@@ -1,0 +1,60 @@
+.cerf {
+    background-image: url(image.png);
+    height: 460px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+.textcerf {
+    padding-left: 40px;
+    padding-top: 40px;
+    color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+  font-family: roboto;
+  letter-spacing: 0.33em;
+}
+
+.cerftext {
+    padding-left: 40px;
+  color: white;
+  font-size: 30px;
+  font-family: roboto;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  
+}
+
+@font-face {
+    font-family: roboto ;
+    src: url(Roboto-VariableFont_wdth,wght.ttf);
+}
+
+.button {
+    border: none;
+    outline: none;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: Roboto, Verdana, Tahoma, sans;
+    padding: 12px 20px;
+    border-radius: 5px;
+    color: #000000;
+    margin-left: 40px;
+    margin-top: 200px;
+    z-index: 1s;
+    font-weight: 700
+  }
+
+  .button:hover {
+    color: #0073c4
+  }
+  .button.blue {
+    background: #a4f422;
+  }
+  .button:hover {
+    box-shadow: 2px 2px 4px 0 rgba(0, 29, 85, 0.25);
+    background: #ffffff;
+    transition: 0.3s
+  }
